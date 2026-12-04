@@ -1,23 +1,21 @@
 namespace oop_workshop.core;
 
 public class Book :
-    IDownloadable, IReadable, IViewable, IRatable
+    MediaItem, IDownloadable, IReadable, IViewable, IRatable
 {
-    public string Title { get; set; }
     public string Author { get; set; }
     public string Language { get; set; }
     public int Pages { get; set; }
-    public int ReleaseYear { get; set; }
     public string ISBN { get; set; }
 
     public Book(string title, string author, string language, int pages, int releaseYear, string isbn)
     {
-        Title = title;
-        Author = author;
-        Language = language;
-        Pages = pages;
-        ReleaseYear = releaseYear;
-        ISBN = isbn;
+        this.Title = title;
+        this.Author = author;
+        this.Language = language;
+        this.Pages = pages;
+        this.Year = releaseYear;
+        this.ISBN = isbn;
     }
 
     public void Read()

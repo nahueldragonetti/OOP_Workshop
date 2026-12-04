@@ -1,8 +1,8 @@
 namespace oop_workshop.core;
 
-public class Song : IPlayable, IDownloadable, IRatable
+public class Song :
+MediaItem, IPlayable, IDownloadable, IRatable
 {
-    public string Title { get; set; }
     public string Composer { get; set; }
     public string Singer { get; set; }
     public string Genre { get; set; }
@@ -10,15 +10,16 @@ public class Song : IPlayable, IDownloadable, IRatable
     public int Duration { get; set; }
     public string Language { get; set; }
 
-    public Song(string title, string composer, string singer, string genre, string fileType, int duration, string language)
+    public Song(string title, string composer, string singer, string genre, string fileType, int releaseYear, int duration, string language)
     {
-        Title = title;
-        Composer = composer;
-        Singer = singer;
-        Genre = genre;
-        FileType = fileType;
-        Duration = duration;
-        Language = language;
+        this.Title = title;
+        this.Year = releaseYear;
+        this.Composer = composer;
+        this.Singer = singer;
+        this.Genre = genre;
+        this.FileType = fileType;
+        this.Duration = duration;
+        this.Language = language;
     }
 
     public void Play()

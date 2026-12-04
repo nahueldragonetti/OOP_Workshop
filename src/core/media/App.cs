@@ -3,13 +3,12 @@ namespace oop_workshop.core;
 public class App :
     MediaItem, IDownloadable, IRatable, IExecutable
 {
-    public string Title { get; set; }
     public string Version { get; set; }
     public string Publisher { get; set; }
     public string SupportedPlatforms { get; set; }
     public int Size { get; set; }
-   
-       public App(string title, string version, string publisher, string supportedPlatforms, int size)
+
+    public App(string title, string version, string publisher, string supportedPlatforms, int size)
     {
         this.Title = title;
         this.Version = version;

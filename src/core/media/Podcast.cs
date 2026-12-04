@@ -1,7 +1,7 @@
 namespace oop_workshop.core;
 
 public class Podcast :
-    IDownloadable, IPlayable, IRatable
+    MediaItem, IDownloadable, IPlayable, IRatable
 {
     public string Title { get; set; }
     public int ReleaseYear { get; set; }
@@ -12,24 +12,24 @@ public class Podcast :
   
     public Podcast(string title, int releaseYear, string host, string guest, int episodeNumber, string language)
     {
-        Title = title;
-        Genre = genre;
-        Host = host;
-        Guest = guest;
-        EpisodeNumber = episodeNumber;
-        Language = language;
+        this.Title = title;
+        this.Genre = genre;
+        this.Host = host;
+        this.Guest = guest;
+        this.EpisodeNumber = episodeNumber;
+        this.Language = language;
     }
 
     public void Play()
     {
-        Console.WriteLine($"The Podcast \"{title}\" was played");
+        Console.WriteLine($"The Podcast \"{Title}\" was played");
     }
     public void Download()
     {
-        Console.WriteLine($"The Podcast \"{title}\" was downloaded");
+        Console.WriteLine($"The Podcast \"{Title}\" was downloaded");
     }
-    public void Rate()
+    public void Rate(int rating)
     {
-        Console.WriteLine($"The Podcast \"{title}\" was rated");
+        Console.WriteLine($"The Podcast \"{Title}\" was rated");
     }
 }

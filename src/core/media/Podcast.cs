@@ -7,8 +7,9 @@ public class Podcast :
     public string Guest { get; set; }
     public int EpisodeNumber { get; set; }
     public string Language { get; set; }
+    public string Genre { get; set; }
 
-    public Podcast(string title, int releaseYear, string host, string guest, int episodeNumber, string language)
+    public Podcast(string title, int releaseYear, string host, string guest, int episodeNumber, string language, string genre)
     {
         this.Title = title;
         this.Year = releaseYear;

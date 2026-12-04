@@ -7,9 +7,9 @@ public class App :
     public string Version { get; set; }
     public string Publisher { get; set; }
     public string SupportedPlatforms { get; set; }
-    public string Size { get; set; }
+    public int Size { get; set; }
    
-       public Apps(string title, string version, string publisher, string supportedPlatforms, int size)
+       public App(string title, string version, string publisher, string supportedPlatforms, int size)
     {
         this.Title = title;
         this.Version = version;

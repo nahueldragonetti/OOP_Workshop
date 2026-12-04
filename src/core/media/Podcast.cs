@@ -3,16 +3,15 @@ namespace oop_workshop.core;
 public class Podcast :
     MediaItem, IDownloadable, IPlayable, IRatable
 {
-    public string Title { get; set; }
-    public int ReleaseYear { get; set; }
     public string Host { get; set; }
     public string Guest { get; set; }
     public int EpisodeNumber { get; set; }
     public string Language { get; set; }
-  
+
     public Podcast(string title, int releaseYear, string host, string guest, int episodeNumber, string language)
     {
         this.Title = title;
+        this.Year = releaseYear;
         this.Genre = genre;
         this.Host = host;
         this.Guest = guest;

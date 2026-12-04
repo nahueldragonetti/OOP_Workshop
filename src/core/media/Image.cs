@@ -1,15 +1,14 @@
 namespace oop_workshop.core;
 
-public class Image : 
+public class Image :
     MediaItem, IDownloadable, IRatable, IViewable
 {
-    public string Title { get; set; }
     public string Resolution { get; set; }
     public string FileFormat { get; set; }
     public int FileSize { get; set; }
     public string DateTaken { get; set; }
-  
-    public Image (string title, string resolution, string fileFormat, int fileSize, string dataTaken)
+
+    public Image(string title, string resolution, string fileFormat, int fileSize, string dataTaken)
     {
         this.Title = title;
         this.Resolution = resolution;
@@ -27,7 +26,7 @@ public class Image :
     {
         Console.WriteLine($"The Image \"{Title}\" was rated");
     }
-        public void View()
+    public void View()
     {
         Console.WriteLine($"The Image \"{Title}\" was view");
     }

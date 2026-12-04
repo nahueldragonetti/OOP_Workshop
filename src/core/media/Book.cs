@@ -1,6 +1,6 @@
 namespace oop_workshop.core;
 
-class Book :
+public class Book :
     IDownloadable, IReadable, IViewable
 {
     public string Title { get; set; }
@@ -22,16 +22,16 @@ class Book :
 
     public void Read()
     {
-        Console.WriteLine($"The book \"{title}\" was read");
+        Console.WriteLine($"The book \"{Title}\" was read");
     }
 
     public void Download()
     {
-        Console.WriteLine($"The book \"{title}\" was downloaded");
+        Console.WriteLine($"The book \"{Title}\" was downloaded");
     }
 
     public void View()
     {
-        Console.WriteLine($"The book \"{title}\" was viewed");
+        Console.WriteLine($"The book \"{Title}\" was viewed");
     }
 }

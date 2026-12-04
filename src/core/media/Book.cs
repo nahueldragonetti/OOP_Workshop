@@ -22,12 +22,12 @@ public class Book :
 
     public void Read()
     {
-        Console.WriteLine($"The book \"{title}\" was read");
+        Console.WriteLine($"The book \"{Title}\" was read");
     }
 
     public void Download()
     {
-        Console.WriteLine($"The book \"{title}\" was downloaded");
+        Console.WriteLine($"The book \"{Title}\" was downloaded");
     }
 
     public void View()

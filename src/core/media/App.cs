@@ -1,8 +1,9 @@
 namespace oop_workshop.core;
-public class Apps : 
+
+public class App :
     MediaItem, IDownloadable, IRatable, IExecutable
 {
-    public string Title { get; set; } 
+    public string Title { get; set; }
     public string Version { get; set; }
     public string Publisher { get; set; }
     public string SupportedPlatforms { get; set; }
@@ -28,5 +29,9 @@ public class Apps :
     public void Rate(int rating)
     {
         Console.WriteLine($"The song \"{Title}\" was rated");
+    }
+    public void Execute()
+    {
+        Console.WriteLine($"The app \"{Title}\" was executed");
     }
 }

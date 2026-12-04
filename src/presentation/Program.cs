@@ -6,6 +6,10 @@ class Program
     {
         Console.WriteLine("Hello, World!");
         core.CoreLayer coreLayer = new core.CoreLayer();
-        coreLayer.ParserTest();
+        var mediaItems = coreLayer.ParserTest();
+        foreach (var item in mediaItems)
+        {
+            Console.WriteLine($"Title: {item.Title}, Year: {item.Year}, Type: {item.GetType().Name}");
+        }
     }
 }

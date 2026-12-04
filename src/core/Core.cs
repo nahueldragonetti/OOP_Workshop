@@ -2,18 +2,24 @@
 
 public class CoreLayer
 {
-    public void ParserTest()
+    public List<MediaItem> ParserTest()
     {
+        var mediaItems = new List<MediaItem>();
         var data = oop_workshop.data.CsvParser.ParseFromFile("../data/data.csv");
-        for (int i = 0; i < data.Count; i++)
-        {
-            var item = data[i];
 
-            if (item["Type"] == "EBook")
+        foreach (var item in data)
+        {
+            switch (item["Type"])
             {
-                var ebook = new Book(item["Title"], item["Author"], item["Language"], int.Parse(item["Pages"]), int.Parse(item["Year"]), item["ISBN"]);
-                Console.WriteLine($"Book: {ebook.Title}, {ebook.Author}, {ebook.Language}, {ebook.Pages} pages, {ebook.ReleaseYear}, ISBN: {ebook.ISBN}");
+                case "EBook":
+                    mediaItems.Add(new Book(item["Title"], item["Author"], item["Language"], int.Parse(item["Pages"]), int.Parse(item["Year"]), item["ISBN"]));
+                    break;
+                case "VideoGame":
+                    mediaItems.Add(new VideoGame(item["Title"], item["Genre"], item["Publisher"], int.Parse(item["Year"]), item["Platform"]));
+                    break;
             }
         }
+
+        return mediaItems;
     }
 }

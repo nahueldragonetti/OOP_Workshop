@@ -5,11 +5,14 @@ class Program
     static void Main(string[] args)
     {
         Console.WriteLine("Hello, World!");
-        core.CoreLayer coreLayer = new core.CoreLayer();
-        var mediaItems = coreLayer.ParserTest();
+
+        var mediaItems = oop_workshop.core.MediaParser.ParseMediaItems("../data/data.csv");
+
         foreach (var item in mediaItems)
         {
-            Console.WriteLine($"Title: {item.Title}, Year: {item.Year}, Type: {item.GetType().Name}");
+            if (item is oop_workshop.core.Book book)
+                Console.WriteLine($"Book: {book.Title}, Author: {book.Author}, Language: {book.Language}, Pages: {book.Pages}, Year: {book.Year}, ISBN: {book.ISBN}");
+
         }
     }
 }

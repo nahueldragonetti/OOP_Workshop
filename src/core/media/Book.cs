@@ -32,11 +32,11 @@ public class Book :
 
     public void View()
     {
-        Console.WriteLine($"The book \"{title}\" was viewed");
+        Console.WriteLine($"The book \"{Title}\" was viewed");
     }
 
-        public void Rate()
+    public void Rate(int rating)
     {
-        Console.WriteLine($"The book \"{title}\" was rated");
+        Console.WriteLine($"The book \"{Title}\" was rated {rating}");
     }
 }

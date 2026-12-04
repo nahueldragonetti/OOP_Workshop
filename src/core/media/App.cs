@@ -8,19 +8,18 @@ public class Apps :
     public string SupportedPlatforms { get; set; }
     public string Size { get; set; }
    
-       public App(string title, string version, string publisher, string supportedPlatforms, int size, int genre)
+       public Apps(string title, string version, string publisher, string supportedPlatforms, int size)
     {
         this.Title = title;
         this.Version = version;
         this.Publisher = publisher;
         this.SupportedPlatforms = supportedPlatforms;
-        this.Genre = genre;
         this.Size = size;
     }
 
     public void Play()
     {
-        Console.WriteLine($"The song \"{Title}\" was played");
+        Console.WriteLine($"The song \"{Title}\" was executed");
     }
     public void Download()
     {

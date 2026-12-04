@@ -5,15 +5,13 @@ public class Image :
 {
     public string Resolution { get; set; }
     public string FileFormat { get; set; }
-    public int FileSize { get; set; }
     public string DataTaken { get; set; }
 
-    public Image(string title, string resolution, string fileFormat, int fileSize, string dataTaken)
+    public Image(string title, string resolution, string fileFormat, string dataTaken)
     {
         this.Title = title;
         this.Resolution = resolution;
         this.FileFormat = fileFormat;
-        this.FileSize = fileSize;
         this.DataTaken = dataTaken;
     }
 

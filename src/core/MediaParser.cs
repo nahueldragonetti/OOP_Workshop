@@ -5,7 +5,7 @@ public static class MediaParser
     public static List<MediaItem> ParseMediaItems(string csvFilePath)
     {
         var mediaItems = new List<MediaItem>();
-        var data = oop_workshop.data.CsvParser.ParseFromFile("../data/data.csv");
+        var data = oop_workshop.data.CsvParser.ParseFromFile(csvFilePath);
 
         foreach (var item in data)
         {

@@ -2,7 +2,7 @@
 
 public class Borrower : User
 {
-    public Borrower()
+    public Borrower(string SSN, string name, int age): base(SSN, name, age)
     {
     }
 

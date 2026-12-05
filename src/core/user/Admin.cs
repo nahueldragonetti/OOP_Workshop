@@ -2,7 +2,7 @@
 
 public class Admin : User
 {
-    public Admin()
+    public Admin(string SSN, string name, int age): base(SSN, name, age)
     {
     }
 

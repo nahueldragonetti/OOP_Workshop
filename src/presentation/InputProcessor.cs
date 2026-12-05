@@ -1,29 +1,29 @@
-﻿namespace oop_workshop.core;
+﻿namespace oop_workshop.presentation;
 
 public static class InputProcessor
 {
-    public string SelectedUser;
-    public string Name;
-    public string SSN;
     public static string GetValidUserType()
     {
-        SelectedUser =  ExceptionHandler.GetValidUser("Please enter the status you wish to enter the application with:", { "Admin", "Borrower", "Employee" })
-        return SelectedUser;
+        return ExceptionHandler.GetValidUser(
+            "Please enter the status you wish to enter the application with:",
+            new[] { "Admin", "Borrower", "Employee" });
     }
 
     public static string GetName()
     {
-        Console.WriteLine("Please enter your name :");
-        Console.ReadLine(Name);
-        return Name;
+        Console.WriteLine("Please enter your name:");
+        return Console.ReadLine() ?? string.Empty;
     }
 
     public static string GetSSN()
     {
-        Console.WriteLine("Please enter your SSN :");
-        Console.ReadLine(SSN);
-        return SSN;
+        Console.WriteLine("Please enter your SSN:");
+        return Console.ReadLine() ?? string.Empty;
     }
-    
-    
+
+    public static int GetAge()
+    {
+        return ExceptionHandler.GetInt(
+            "Please enter a valid age:");
+    }
 }
